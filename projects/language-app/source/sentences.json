@@ -884,4 +884,8 @@
 }, {
     "en": "It’s going to take some time to get used to working from home.",
     "tr": "Evden çalışmaya alışmak biraz zaman alacak."
+}, {
+    "en": "Did you watch a movie over the weekend?",
+    "tr": "Hafta sonu film izlediniz mi?",
+    "img": "/assets/images/projects/language-app/movie.gif"
 }]
