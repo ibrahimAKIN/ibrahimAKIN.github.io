@@ -973,4 +973,9 @@
 }, {
     "en": "Please dispose of the sewage in time.",
     "tr": "Lütfen kanalizasyon atıklarınızı zamanında bertaraf edin."
+}, {
+    "en": "Worrying does not take away tomorrow’s troubles. It takes away today’s peace.",
+    "tr": "Dertlenmek yarının sıkıntılarını ortadan kaldırmaz. Bugünün huzurunu kaçırır.",
+    "img": "/assets/images/projects/language-app/worrying.gif",
+    "quo": "Randy Armstrong"
 }]
