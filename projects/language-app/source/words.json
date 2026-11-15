@@ -1380,6 +1380,11 @@
     "def": "legally take (another's child) and bring it up as one's own.",
     "pos": "verb"
 }, {
+    "en": "adoption",
+    "tr": "benimseme, evlat edinme",
+    "def": "the action or fact of legally taking another's child and bringing it up as one's own, or the fact of being adopted.",
+    "pos": "noun"
+}, {
     "en": "principal",
     "tr": "en önemli, asıl",
     "def": "first in order of importance; main.",
@@ -4653,11 +4658,6 @@
     "en": "excerpt",
     "tr": "alıntı",
     "def": "a short extract from a film, broadcast, or piece of music or writing.",
-    "pos": "noun"
-}, {
-    "en": "adoption",
-    "tr": "benimseme, evlat edinme",
-    "def": "the action or fact of legally taking another's child and bringing it up as one's own, or the fact of being adopted.",
     "pos": "noun"
 }, {
     "en": "abode",
