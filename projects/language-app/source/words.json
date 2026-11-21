@@ -393,7 +393,9 @@
     "img": "/assets/images/projects/language-app/helm.jpeg"
 }, {
     "en": "inconvenience",
-    "tr": "rahatsızlık"
+    "tr": "rahatsızlık",
+    "def": "trouble or difficulty caused to one's personal requirements or comfort.",
+    "pos": "noun"
 }, {
     "en": "knackered",
     "tr": "çok yorgun"
