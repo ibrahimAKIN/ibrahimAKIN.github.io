@@ -392,6 +392,11 @@
     "tr": "dümen",
     "img": "/assets/images/projects/language-app/helm.jpeg"
 }, {
+    "en": "convenience",
+    "tr": "kolaylık",
+    "def": "the state of being able to proceed with something with little effort or difficulty.",
+    "pos": "noun"
+}, {
     "en": "inconvenience",
     "tr": "rahatsızlık",
     "def": "trouble or difficulty caused to one's personal requirements or comfort.",
