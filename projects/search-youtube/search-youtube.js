@@ -35,6 +35,7 @@ function callback(res) {
     const length = trim.length;
     if (res[1].length > 0) {
         const a = document.createElement('div');
+        a.setAttribute('tabindex', '-1');
         a.setAttribute('id', 'list');
         const lower = trim.toLowerCase();
         inp.parentNode.parentNode.appendChild(a);

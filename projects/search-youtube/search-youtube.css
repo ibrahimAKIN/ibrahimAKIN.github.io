@@ -143,6 +143,7 @@ button {
     background-color: var(--light-btn);
     border-left: 1px solid var(--light-bdr);
     border-radius: 0 20px 20px 0;
+    outline-offset: -1.8px;
     padding: 0 8px 0 4px;
     width: 70px;
     min-width: 50px;

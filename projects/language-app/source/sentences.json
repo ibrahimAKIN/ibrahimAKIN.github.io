@@ -863,4 +863,123 @@
 }, {
     "en": "I ordered food.",
     "tr": "Yemek sipariş ettim."
+}, {
+    "en": "Dine here.",
+    "tr": "Burada yemek yiyin."
+}, {
+    "en": "I can't order every meal.",
+    "tr": "Her öğünü sipariş edemem."
+}, {
+    "en": "Would you like to see the new cellular phones also?",
+    "tr": "Yeni cep telefonlarını da görmek ister misiniz?"
+}, {
+    "en": "To get to York Avenue, first take Fifth Avenue, York Avenue is straight ahead.",
+    "tr": "York Bulvarı'na ulaşmak için önce Beşinci Cadde'ye girin, York Bulvarı dümdüz ileridedir."
+}, {
+    "en": "You can take the bus or you can drive.",
+    "tr": "Otobüse binebilir veya arabayla gidebilirsiniz."
+}, {
+    "en": "I'm not used to pronouncing this sound.",
+    "tr": "Bu sesi telaffuz etmeye alışkın değilim."
+}, {
+    "en": "It’s going to take some time to get used to working from home.",
+    "tr": "Evden çalışmaya alışmak biraz zaman alacak."
+}, {
+    "en": "Did you watch a movie over the weekend?",
+    "tr": "Hafta sonu film izlediniz mi?",
+    "img": "/assets/images/projects/language-app/movie.gif"
+}, {
+    "en": "I got sick on Saturday.",
+    "tr": "Cumartesi günü hastalandım."
+}, {
+    "en": "I've never tried any of these.",
+    "tr": "Bunlardan hiçbirini hiç denemedim."
+}, {
+    "en": "I go to the gym during my lunch break.",
+    "tr": "Öğle tatilinde spor salonuna gidiyorum."
+}, {
+    "en": "You'll have this composition written by noon tomorrow, won't you?",
+    "tr": "Bu kompozisyonu yarın öğlene kadar yazmış olacaksınız, değil mi?"
+}, {
+    "en": "The meeting ended at noon.",
+    "tr": "Toplantı öğle saatlerinde sona erdi."
+}, {
+    "en": "I spent some time on the internet.",
+    "tr": "İnternette biraz vakit geçirdim."
+}, {
+    "en": "After I got off the bus, I ran and caught the bus.",
+    "tr": "Otobüsten indikten sonra koşarak otobüse yetiştim."
+}, {
+    "en": "Pick up the phone.",
+    "tr": "Telefonu aç."
+}, {
+    "en": "Please hang up.",
+    "tr": "Lütfen telefonu kapatın."
+}, {
+    "en": "I have encountered many different problems.",
+    "tr": "Çok farklı sorunlarla karşılaştım."
+}, {
+    "en": "Maybe we can start with the course.",
+    "tr": "Belki kursla başlayabiliriz."
+}, {
+    "en": "If you have any suggestions, we will continue accordingly.",
+    "tr": "Öneriniz olursa ona göre devam ederiz."
+}, {
+    "en": "One in five employees admits to taking time off because of stress.",
+    "tr": "Beş çalışandan biri stres nedeniyle izin aldığını itiraf ediyor.",
+    "img": "/assets/images/projects/language-app/timeoff.gif"
+}, {
+    "en": "I should like to request a leave of absence.",
+    "tr": "İzin talebinde bulunmak istiyorum."
+}, {
+    "en": "It's my day off.",
+    "tr": "Bugün izin günüm."
+}, {
+    "en": "I leave work at six o'clock.",
+    "tr": "İşten saat altıda çıkıyorum."
+}, {
+    "en": "We can do the lesson.",
+    "tr": "Dersi işleyebiliriz."
+}, {
+    "en": "Then we can change the subject depending on the situation.",
+    "tr": "Daha sonra duruma göre konuyu değiştirebiliriz."
+}, {
+    "en": "I started looking for a new job.",
+    "tr": "Yeni bir iş aramaya başladım."
+}, {
+    "en": "Damaged screw extractor",
+    "tr": "Hasarlı vida çıkarıcı"
+}, {
+    "en": "How do I get a damaged screw out?",
+    "tr": "Hasarlı bir vidayı nasıl çıkarabilirim?"
+}, {
+    "en": "I have severe throat pain.",
+    "tr": "Şiddetli boğaz ağrım var."
+}, {
+    "en": "Pluck up the courage.",
+    "tr": "Cesaretini topla."
+}, {
+    "en": "You may begin at the sound of the cannon.",
+    "tr": "Topun sesiyle başlayabilirsiniz."
+}, {
+    "en": "It was very nice to meet you.",
+    "tr": "Seninle tanışmak çok güzeldi."
+}, {
+    "en": "Thank you for your time.",
+    "tr": "Zaman ayırdığın için teşekkürler."
+}, {
+    "en": "I'm good, thanks. How about you?",
+    "tr": "İyiyim teşekkürler. Peki ya sen?"
+}, {
+    "en": "Please dispose of the sewage in time.",
+    "tr": "Lütfen kanalizasyon atıklarınızı zamanında bertaraf edin."
+}, {
+    "en": "Worrying does not take away tomorrow’s troubles. It takes away today’s peace.",
+    "tr": "Dertlenmek yarının sıkıntılarını ortadan kaldırmaz. Bugünün huzurunu kaçırır.",
+    "img": "/assets/images/projects/language-app/worrying.gif",
+    "quo": "Randy Armstrong"
+}, {
+    "en": "We spend more time learning how to make a living than we do learning how to make a life.",
+    "tr": "Yaşamı nasıl kuracağımızı öğrenmekten çok, geçimimizi nasıl sağlayacağımızı öğrenmeye zaman harcıyoruz.",
+    "quo": "Muhammad Ali"
 }]
