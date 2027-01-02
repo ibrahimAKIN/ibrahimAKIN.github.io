@@ -392,8 +392,15 @@
     "tr": "dümen",
     "img": "/assets/images/projects/language-app/helm.jpeg"
 }, {
+    "en": "convenience",
+    "tr": "kolaylık",
+    "def": "the state of being able to proceed with something with little effort or difficulty.",
+    "pos": "noun"
+}, {
     "en": "inconvenience",
-    "tr": "rahatsızlık"
+    "tr": "rahatsızlık",
+    "def": "trouble or difficulty caused to one's personal requirements or comfort.",
+    "pos": "noun"
 }, {
     "en": "knackered",
     "tr": "çok yorgun"
@@ -1056,6 +1063,10 @@
     "tr": "akıbet, bilanço",
     "def": "the consequences or aftereffects of a significant unpleasant event."
 }, {
+    "en": "afterward",
+    "tr": "daha sonra",
+    "pos": "adverb"
+}, {
     "en": "captive",
     "tr": "kısıtlanmış, hapsedilmiş"
 }, {
@@ -1375,6 +1386,16 @@
     "tr": "adapte etmek",
     "pos": "verb"
 }, {
+    "en": "adopt",
+    "tr": "evlat edinmek",
+    "def": "legally take (another's child) and bring it up as one's own.",
+    "pos": "verb"
+}, {
+    "en": "adoption",
+    "tr": "benimseme, evlat edinme",
+    "def": "the action or fact of legally taking another's child and bringing it up as one's own, or the fact of being adopted.",
+    "pos": "noun"
+}, {
     "en": "principal",
     "tr": "en önemli, asıl",
     "def": "first in order of importance; main.",
@@ -1447,11 +1468,6 @@
     "en": "elapse",
     "tr": "geçmek",
     "def": "(of time) pass or go by.",
-    "pos": "verb"
-}, {
-    "en": "adopt",
-    "tr": "evlat edinmek",
-    "def": "legally take (another's child) and bring it up as one's own.",
     "pos": "verb"
 }, {
     "en": "weather",
@@ -2641,6 +2657,11 @@
     "def": "favored by or involving good luck or fortune; lucky.",
     "pos": "adjective"
 }, {
+    "en": "unfortunate",
+    "tr": "talihsiz",
+    "def": "having or marked by bad fortune; unlucky.",
+    "pos": "adjective"
+}, {
     "en": "subsequent",
     "tr": "sonraki, müteakip",
     "def": "coming after something in time; following.",
@@ -3374,6 +3395,11 @@
     "tr": "kaldıraç, nüfuz",
     "def": "the exertion of force by means of a lever or an object used in the manner of a lever.",
     "pos": "noun"
+}, {
+    "en": "extraordinary",
+    "tr": "olağanüstü, sıradışı",
+    "def": "very unusual or remarkable.",
+    "pos": "adjective"
 }, {
     "en": "phenomenal",
     "tr": "olağanüstü",
@@ -4655,11 +4681,6 @@
     "def": "a short extract from a film, broadcast, or piece of music or writing.",
     "pos": "noun"
 }, {
-    "en": "adoption",
-    "tr": "benimseme, evlat edinme",
-    "def": "the action or fact of legally taking another's child and bringing it up as one's own, or the fact of being adopted.",
-    "pos": "noun"
-}, {
     "en": "abode",
     "tr": "mesken",
     "def": "a place of residence; a house or home.",
@@ -5361,5 +5382,90 @@
     "en": "rely",
     "tr": "güvenmek",
     "def": "depend on with full trust or confidence.",
+    "pos": "verb"
+}, {
+    "en": "improvise",
+    "tr": "doğaçlama yapmak",
+    "def": "create and perform (music, drama, or verse) spontaneously or without preparation.",
+    "pos": "verb"
+}, {
+    "en": "indisputable",
+    "tr": "tartışılmaz",
+    "def": "unable to be challenged or denied.",
+    "pos": "adjective"
+}, {
+    "en": "thrive",
+    "tr": "gelişmek, serpilmek",
+    "def": "(of a child, animal, or plant) grow or develop well or vigorously.",
+    "pos": "verb"
+}, {
+    "en": "breed",
+    "tr": "yavrulamak",
+    "def": "(of animals) mate and then produce offspring.",
+    "pos": "verb"
+}, {
+    "en": "offspring",
+    "tr": "yavru",
+    "def": "a person's child or children.",
+    "pos": "noun"
+}, {
+    "en": "facilitate",
+    "tr": "kolaylaştırmak",
+    "def": "make (an action or process) easy or easier.",
+    "pos": "verb"
+}, {
+    "en": "enhance",
+    "tr": "geliştirmek, iyileştirmek",
+    "def": "intensify, increase, or further improve the quality, value, or extent of.",
+    "pos": "verb"
+}, {
+    "en": "conceal",
+    "tr": "gizlemek, örtmek",
+    "def": "keep from sight; hide.",
+    "pos": "verb"
+}, {
+    "en": "tenuous",
+    "tr": "seyrek, belli belirsiz",
+    "def": "very weak or slight.",
+    "pos": "adjective"
+}, {
+    "en": "prodigious",
+    "tr": "harika, devasa",
+    "def": "remarkably or impressively great in extent, size, or degree.",
+    "pos": "adjective"
+}, {
+    "en": "audacious",
+    "tr": "cesur, gözü pek",
+    "def": "showing a willingness to take surprisingly bold risks.",
+    "pos": "adjective"
+}, {
+    "en": "stethoscope",
+    "tr": "stetoskop",
+    "def": "a medical instrument for listening to the action of someone's heart or breathing, typically having a small disk-shaped resonator that is placed against the chest, and two tubes connected to earpieces.",
+    "pos": "noun"
+}, {
+    "en": "flood",
+    "tr": "akın etmek, çok sayıda olmak",
+    "def": "an overflowing of a large amount of water beyond its normal confines, especially over what is normally dry land.",
+    "pos": "noun"
+}, {
+    "en": "bibliography",
+    "tr": "kaynakça",
+    "def": "a list of the books referred to in a scholarly work, typically printed as an appendix.",
+    "pos": "noun"
+}, {
+    "en": "passivity",
+    "tr": "dirençsizlik, pasiflik",
+    "def": "acceptance of what happens, without active response or resistance.",
+    "pos": "noun"
+}, {
+    "en": "baffled",
+    "tr": "şaşkın",
+    "def": "totally bewilder or perplex.",
+    "pos": "adjective"
+}, {
+    "en": "proliferate",
+    "tr": "hızla çoğalmak",
+    "def": "increase rapidly in numbers; multiply.",
     "pos": "verb"
 }]
